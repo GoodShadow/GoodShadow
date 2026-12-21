@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://atomcore.de"><img src="./atomcore-wordmark.png" alt="AtomCore.de" width="720"></a>
+</p>
+
 # GoodShadow · AtomCore
 
 **Self-hosted infrastructure. Practical automation. Community tooling.**
@@ -34,3 +38,5 @@ Linux · Docker · Networking · WireGuard · Python · JavaScript · Automation
 - Publish reusable components after reviewing them for secrets, private data and licensing.
 
 This profile is the starting point for sharing selected AtomCore work publicly. Projects listed above are not necessarily open source or available for download yet.
+
+<p align="center"><img src="./atomcore-orbit.gif" alt="AtomCore animated orbit" width="88"></p>
