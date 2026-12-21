@@ -39,4 +39,4 @@ Linux · Docker · Networking · WireGuard · Python · JavaScript · Automation
 
 This profile is the starting point for sharing selected AtomCore work publicly. Projects listed above are not necessarily open source or available for download yet.
 
-<p align="center"><img src="./atomcore-orbit.gif" alt="AtomCore animated orbit" width="88"></p>
+<p align="center"><img src="./atomcore-orbit-rund.gif" alt="AtomCore animated orbit" width="120"></p>
